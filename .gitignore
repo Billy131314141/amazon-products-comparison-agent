@@ -1,0 +1,13 @@
+#ignore this in github
+
+# environment variables
+.env
+
+# Cache folders
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# Learning material (not for public repo)
+LEARNING_GUIDE.md
